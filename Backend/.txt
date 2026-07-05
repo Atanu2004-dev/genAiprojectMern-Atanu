@@ -1,0 +1,96 @@
+{
+  "matchScore": 92,
+  "title": "Backend Engineer — Mid to Senior Level",
+  "technicalQuestions": [
+    {
+      "question": "You've designed and maintained microservices handling 2M+ daily requests. Can you describe a challenging architectural decision you faced when scaling a microservice, and how you addressed it?",
+      "intention": "To assess the candidate's deep understanding of distributed systems, practical experience with scalability challenges, and problem-solving approach under high load.",
+      "answer": "The candidate should discuss a specific architectural challenge (e.g., data consistency, inter-service communication patterns, fault tolerance, monitoring), the trade-offs considered (e.g., CAP theorem implications), and the specific solutions implemented, along with their impact."
+    },
+    {
+      "question": "Tell me about your experience migrating a legacy monolith to a containerized architecture using Docker and Kubernetes. What were the biggest hurdles, and how did you overcome them?",
+      "intention": "To evaluate practical experience with modern deployment and infrastructure strategies, understanding of challenges in large-scale refactoring, and ability to implement robust solutions.",
+      "answer": "The candidate should detail challenges such as dependency management, data migration, stateful vs. stateless services, networking within Kubernetes, and CI/CD integration. They should explain the methodologies used (e.g., strangler fig pattern, gradual rollout) and the tools/techniques employed to overcome these hurdles."
+    },
+    {
+      "question": "You significantly reduced API response time through caching and query optimization. Can you walk me through a specific instance where you identified a performance bottleneck and the steps you took to resolve it?",
+      "intention": "To assess the candidate's debugging skills, knowledge of performance tuning techniques (both database and application level), and ability to measure and articulate the impact of their optimizations.",
+      "answer": "The candidate should describe the specific bottleneck (e.g., inefficient query, N+1 problem, lack of caching), the tools used to identify it (e.g., profiling tools, database explain plans, monitoring dashboards), the exact optimization applied (e.g., adding an index, implementing a Redis cache, optimizing a loop), and the quantitative results achieved."
+    },
+    {
+      "question": "The job involves working with both RESTful and GraphQL APIs. Could you share your experience with GraphQL, perhaps detailing a project where you used it or discussing its advantages/disadvantages compared to REST?",
+      "intention": "To probe the candidate's familiarity with GraphQL, identify any potential skill gaps, and understand their architectural preferences and critical thinking regarding API design choices.",
+      "answer": "If direct experience is limited, the candidate should articulate a theoretical understanding of GraphQL, comparing its benefits (e.g., over-fetching/under-fetching, single endpoint) and drawbacks (e.g., caching complexity, learning curve) relative to REST. If they have experience, they should describe a relevant project and specific design decisions."
+    }
+  ],
+  "behavioralQuestions": [
+    {
+      "question": "You mentioned enjoying turning ambiguous problems into clean, maintainable systems. Can you share an example of a particularly ambiguous problem you faced in a previous role and how you approached breaking it down and building a solution?",
+      "intention": "To assess the candidate's structured problem-solving approach, ability to manage uncertainty, and commitment to delivering maintainable code from abstract requirements.",
+      "answer": "The candidate should describe an ambiguous problem, the steps taken to gather information and clarify requirements (e.g., asking clarifying questions, stakeholder interviews, prototyping), how they broke down the problem into manageable parts, and the process of designing and implementing a clean, maintainable solution. Emphasize the iterative nature of the work."
+    },
+    {
+      "question": "You've mentored junior engineers and collaborated with various teams. Describe a situation where you had to influence or guide a team towards a particular technical decision, especially when there was initial disagreement.",
+      "intention": "To evaluate the candidate's leadership, communication, collaboration, and conflict resolution skills, particularly in a technical context.",
+      "answer": "Using the STAR method (Situation, Task, Action, Result), the candidate should describe a specific situation. They should explain the technical decision, the disagreement, how they presented their rationale, listened to opposing views, facilitated discussion, and ultimately guided the team to a consensus or a well-reasoned decision, highlighting the positive outcome."
+    },
+    {
+      "question": "You contribute to open-source CLI tools. What motivates you to engage in open-source work, and how do you apply learnings from those projects to your professional role?",
+      "intention": "To understand the candidate's passion for technology, commitment to continuous learning, and how external experiences (like open-source contributions) enrich their professional development and problem-solving abilities.",
+      "answer": "The candidate should discuss their motivation (e.g., learning new technologies, contributing to the community, solving a personal pain point), describe specific skills or knowledge gained (e.g., collaboration tools, new languages, testing methodologies), and provide examples of how these learnings have been applied to improve their work or approach in professional projects."
+    }
+  ],
+  "skillGaps": [
+    {
+      "skill": "GraphQL experience",
+      "severity": "medium"
+    }
+  ],
+  "preparationPlan": [
+    {
+      "day": 1,
+      "focus": "System Design & Scalability",
+      "tasks": [
+        "Review common system design patterns (e.g., caching strategies, message queues, load balancing, sharding).",
+        "Practice whiteboarding solutions for high-traffic, distributed backend services.",
+        "Revisit experience with microservices architecture and discuss potential challenges in scaling."
+      ]
+    },
+    {
+      "day": 2,
+      "focus": "Node.js & Database Deep Dive",
+      "tasks": [
+        "Review advanced Node.js concepts (event loop, streams, error handling, async patterns).",
+        "Practice complex SQL queries and NoSQL data modeling best practices.",
+        "Understand common database performance pitfalls and optimization techniques (indexing, query plans, connection pooling)."
+      ]
+    },
+    {
+      "day": 3,
+      "focus": "Containerization & Cloud Practices",
+      "tasks": [
+        "Go over advanced Dockerfile optimization techniques and multi-stage builds.",
+        "Review Kubernetes deployment strategies, service discovery, and auto-scaling.",
+        "Understand relevant AWS services for backend development and deployment (EC2, RDS, S3, Lambda, API Gateway, monitoring)."
+      ]
+    },
+    {
+      "day": 4,
+      "focus": "GraphQL Fundamentals & Practice",
+      "tasks": [
+        "Learn GraphQL schema design, queries, mutations, subscriptions, and resolvers.",
+        "Implement a simple GraphQL API using Node.js (e.g., Apollo Server) to gain hands-on experience.",
+        "Understand the advantages and disadvantages of GraphQL compared to REST and when to choose each."
+      ]
+    },
+    {
+      "day": 5,
+      "focus": "Behavioral & Communication Skills",
+      "tasks": [
+        "Prepare STAR method answers for common behavioral questions focusing on collaboration, problem-solving, and leadership.",
+        "Practice explaining complex technical concepts clearly and concisely to a non-technical audience.",
+        "Formulate insightful questions to ask the interviewers about the role, team, and company culture."
+      ]
+    }
+  ]
+}
